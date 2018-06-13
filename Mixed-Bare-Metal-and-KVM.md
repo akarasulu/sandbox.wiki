@@ -1,5 +1,5 @@
-[kvm-bare-metal-test](https://bazaar.subutai.io/users/180/environments/40897)
-------------------------------------------------------------------------------
+Two Mixed
+---------
 
 I used the two US based KVM and Bare Metal peers:
 
@@ -89,4 +89,43 @@ root@c2-kvm:~# logout
 Connection to c2-kvm closed.
 root@c1-bare:~# logout
 Connection to 10.137.87.2 closed.
+```
+
+Many Mixed
+----------
+
+Same configuration but I added 4 mixed peers: 
+
+* [prod-demo-us-1](https://bazaar.subutai.io/peers/6412)
+* [prod-demo-eu-1](https://bazaar.subutai.io/peers/6414)
+* [ny-edge-kvm-demo](https://bazaar.subutai.io/peers/6424)
+* [kg-kvm-edge-asus](https://bazaar.subutai.io/peers/6425)
+
+Using the following containers:
+
+* c1-bare-us
+* c2-bare-eu
+* c3-kvm-ny
+* c4-kvm-kg
+
+Ran the tests first with connectivity and each container could SSH to others in both directions. This time keeping it short to just show log outs for nested ssh sessions. I combined them but this was not exhaustive with every combination. However it seems very solid.
+
+```
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+Last login: Wed Jun 13 16:58:13 2018 from 172.16.125.5
+root@c2-bare-eu:~# logout
+Connection to c2-bare-eu closed.
+root@c4-kvm-kg:~# logout
+Connection to c4-kvm-kg closed.
+root@c2-bare-eu:~# logout
+Connection to c2-bare-eu closed.
+root@c3-kvm-ny:~# logout
+Connection to c3-kvm-ny closed.
+root@c1-bare-us:~# logout
+Connection to c1-bare-us closed.
+root@c2-bare-eu:~# logout
+Connection to c2-bare-eu closed.
+root@c1-bare-us:~# logout
+Connection to 10.13.125.4 closed.
 ```
