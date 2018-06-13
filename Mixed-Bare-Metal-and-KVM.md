@@ -3,6 +3,16 @@ NOTES
 
 * After a while the "Many Mixed" [many-kvm-bare-mixtest](https://bazaar.subutai.io/users/180/environments/40898) env went into CONNECTING on all the containers and never came back on Linux. On Mac one of the containers was in CONNECTING state but then recovered. Linux never did. Windows recovered fully.
 
+Posted to Slack
+
+```
+Man @mike Windows now works like a champ ... Linux and Mac are flaky in comparison that is
+all environments have been solid on windows client with no cycling
+@mike you mentioned may be issues with Linux and Mac for openvpn tap tun drivers ... I think you are right after doing the testing meticulously to see exactly what is happening
+sometimes restarting the p2p service helps
+it stabilized after some time on Linux after the p2p restart
+```
+
 Two Mixed
 ---------
 
