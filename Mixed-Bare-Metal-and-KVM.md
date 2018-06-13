@@ -1,7 +1,7 @@
 NOTES
 -----
 
-* After a while the Many Mixed [many-kvm-bare-mixtest](https://bazaar.subutai.io/users/180/environments/40898) env went into CONNECTING on all the containers and never came back on Linux. On Mac one of the containers was in CONNECTING state but then recovered. Linux never did. Windows recovered fully.
+* After a while the "Many Mixed" [many-kvm-bare-mixtest](https://bazaar.subutai.io/users/180/environments/40898) env went into CONNECTING on all the containers and never came back on Linux. On Mac one of the containers was in CONNECTING state but then recovered. Linux never did. Windows recovered fully.
 
 Two Mixed
 ---------
