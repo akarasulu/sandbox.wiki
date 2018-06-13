@@ -129,3 +129,46 @@ Connection to c2-bare-eu closed.
 root@c1-bare-us:~# logout
 Connection to 10.13.125.4 closed.
 ```
+
+Many Mixed w/ Different Configuration
+-------------------------------------
+
+Many of the issues I've been finding in the last week seem to be coming from my Acer machine with Debian Desktop on a KVM peer. The peer in NY on the edge is running Ubuntu and it seemed to work just fine. Also the KG KVM peer on the last run above ran on my Asus laptop. Just in case I will try the Acer as a control.
+
+
+* [prod-demo-us-1](https://bazaar.subutai.io/peers/6412)
+* [prod-demo-eu-1](https://bazaar.subutai.io/peers/6414)
+* [ny-edge-kvm-demo](https://bazaar.subutai.io/peers/6424)
+* [kg-edge-kvm-acer](https://bazaar.subutai.io/peers/6429)
+
+Using the following containers:
+
+* c1-bare-us
+* c2-bare-eu
+* c3-kvm-ny
+* c4-kvm-kg
+
+Ran the tests first with connectivity and each container could SSH to others in both directions. This time keeping it short to just show log outs for nested ssh sessions. I combined them but this was not exhaustive with every combination. Seems solid.
+
+```
+root@Container-3-vtV:~# logout
+Connection to c3-kvm-ny closed.
+root@Container-2-HS9:~# logout
+Connection to c2-bare-eu closed.
+root@Container-3-vtV:~# logout
+Connection to c3-kvm-ny closed.
+root@Container-2-HS9:~# logout
+Connection to c2-bare-eu closed.
+root@Container-1-0PN:~# logout
+Connection to c1-bare-us closed.
+root@Container-2-HS9:~# logout
+Connection to c2-bare-eu closed.
+root@Container-1-0PN:~# logout
+Connection to c1-bare-us closed.
+root@c4-kvm-kg:~# logout
+Connection to c4-kvm-kg closed.
+root@Container-1-0PN:~# logout
+Connection to 10.44.13.4 closed.
+```
+ 
+
