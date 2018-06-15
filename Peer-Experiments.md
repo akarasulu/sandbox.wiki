@@ -3,3 +3,8 @@ I'm trying to find the cause of the networking issues with SSH key exchange. To 
 * [Bare Metal](https://github.com/akarasulu/sandbox/wiki/Bare-Metal)
 * [KVM](https://github.com/akarasulu/sandbox/wiki/KVM)
 * [Mixed Bare Metal and KVM](https://github.com/akarasulu/sandbox/wiki/Mixed-Bare-Metal-and-KVM)
+
+Notes and Ideas
+---------------
+
+* Trying to test one big mega environment with several applications and several peers instead of having multiple environments. I have a feeling we might have a congestion problem when there are too many environments and too many client configurations from the same Internet line trying to access them. 
