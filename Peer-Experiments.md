@@ -8,3 +8,4 @@ Notes and Ideas
 ---------------
 
 * Trying to test one big mega environment with several applications and several peers instead of having multiple environments. I have a feeling we might have a congestion problem when there are too many environments and too many client configurations from the same Internet line trying to access them. 
+* [EXPERIMENTS] With even one environment but with lots of peers I am cycling in states (this includes the aws, gce, kvm, and our s4u peers in that one environment) ... I will destroy it but I wanted record this information 
